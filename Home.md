@@ -20,5 +20,5 @@ required to both run the game and make it easy for any "_developer to open and u
 
 
 ## table of contents
-* #### [Engine](https://github.com/jHompsUWE/NAAA-No-Afterlife-At-All-/wiki/Engine)
-* #### [Game  ](https://github.com/jHompsUWE/NAAA-No-Afterlife-At-All-/wiki/Game)
+* #### [Engine](Engine/Engine)
+* #### [Game  ](Game/Game)
