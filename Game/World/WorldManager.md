@@ -13,7 +13,7 @@ The world manager has several functions which are used to update elements of the
 
 ## Functions
 
-![World Manager Public!](/Assets/world_manager_public.png "World manager public")
+![World Manager Public](../../Assets/world_manager_public.png)
 
 *This image shows all the public members of the world manager class.*
 
