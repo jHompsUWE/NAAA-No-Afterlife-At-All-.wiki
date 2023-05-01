@@ -2,7 +2,7 @@
 
 The File Manager is responsible for loading in JSON files. The files then can be used to retrieve data or write data, such as load and save the game.
 
-![Image](SaveFile.png)
+![Example](https://github.com/jHompsUWE/NAAA-No-Afterlife-At-All-/wiki/Images/SaveFile.png)
 
 ### How to add files:
 The function `void AddFile(const std::string &fileName, ifstream *file);` adds the file to a map of files.
