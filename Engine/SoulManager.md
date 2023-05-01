@@ -9,8 +9,8 @@
 
 ## Contents:
 
-* [TDD](SoulManager#TDD)
-* [GDD](SoulManager#GDD)
+* [TDD](SoulManager#tdd)
+* [GDD](SoulManager#gdd)
 
 
 
@@ -39,3 +39,6 @@
 * #### `TotalSoulsAmmount(Plane _plane)`
 * #### `ZoneCheck()`
 * #### `Wander()`
+
+
+# GGD
