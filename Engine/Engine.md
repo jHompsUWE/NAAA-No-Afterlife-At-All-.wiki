@@ -38,7 +38,6 @@ Everything that's created by and maintained by the engine
 | [Pathfinding      ](Pathfinding)      |   Engine    | Function |    NAAA    |
 |                                       |             |          |            |
 | [FBXImporter      ](Engine)           |   Engine    | Comment  |   empty    |
-| [FileManager      ](Engine)           |   Engine    |  Class   |   Depre    |
 |                                       |             |          |            |
 | Light                                 |    Game     |  Class   |   Scarle   |
 | ObjectList                            |   Engine    | Include  |   Scarle   |
