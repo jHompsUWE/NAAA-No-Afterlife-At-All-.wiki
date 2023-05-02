@@ -1,4 +1,3 @@
-# GDD
 
 ## Files:
 
