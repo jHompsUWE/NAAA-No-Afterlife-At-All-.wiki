@@ -9,14 +9,12 @@ Contains a button name stored as a string, an event type that can be called when
 
 ButtonToggleWindow -
 
-Inherits from Button.
-A button made for toggling the 'renderable' bool of a 'Window' (or class that inherits from Window) instance.
+Inherits from Button. A button made for toggling the 'renderable' bool of a 'Window' (or class that inherits from Window) instance.
 Contains a pointer to a Window instances, a setter to change this, and a 'Toggle' function that swaps the value of the Window's renderable bool.
 
 ButtonOpenBW - 
 
-Inherits from Button.
-Button Open Building Window. Has similar functionality to Button Toggle Window, but is distinguished in the way it is used by the remote.
+Inherits from Button. Button Open Building Window. Has similar functionality to Button Toggle Window, but is distinguished in the way it is used by the remote.
 
 ButtonSelectBW - 
 
