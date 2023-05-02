@@ -1,5 +1,5 @@
 # TDD
-[TDD](WorldManager)
+[World Manager](WorldManager)
 
 # Game World
 World generation has been simplified. Boosting game performance. It also supports various sizes; the world can be scaled within the engine.
