@@ -30,7 +30,7 @@ Everything that's created by and maintained by the engine
 | [EconomyManager   ](Economy)          |    Game     |  Class   |    NAAA    |
 | [Event            ](Event)            |   Engine    |  Class   |    NAAA    |
 | [EventManager     ](Event)            |   Engine    |  Class   |    NAAA    |
-| [FileManagerV2    ](FileManager)      |   Engine    |  Class   |    NAAA    |
+| [FileManager    ](FileManager)      |   Engine    |  Class   |    NAAA    |
 | [WorldManager     ](WorldManager)     |    Game     |  Class   |    NAAA    |
 | [GameManager      ](GameState)        |   Engine    |  Class   |    NAAA    |
 | [GameMenu         ](GameState)        |   Engine    |  Class   |    NAAA    |
