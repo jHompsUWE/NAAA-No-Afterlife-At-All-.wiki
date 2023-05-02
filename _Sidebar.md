@@ -1,8 +1,8 @@
 ## Overview
 *   [Home](https://github.com/jHompsUWE/NAAA-No-Afterlife-At-All-/wiki/)
-*   [what is NAAA?](home.md)
-*   [game](home.md)
-*   [engine](home.md)
+*   [what is NAAA?](#whatis-naaa)
+*   [game](#game)
+*   [engine]#(engine)
 
 ## [GDD](GDD)
 
