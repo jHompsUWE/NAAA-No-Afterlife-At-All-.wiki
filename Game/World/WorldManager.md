@@ -17,3 +17,4 @@ The world manager has several functions which are used to update elements of the
 
 *This image shows all the public members of the world manager class.*
 
+![](https://i.imgur.com/CceSGAo.jpg)
