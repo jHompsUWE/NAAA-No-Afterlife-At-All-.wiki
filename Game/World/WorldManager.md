@@ -18,3 +18,5 @@ The world manager has several functions which are used to update elements of the
 *This image shows all the public members of the world manager class.*
 
 ![](https://i.imgur.com/CceSGAo.jpg)
+
+There are several Enums used within the world manager. These include ZoneTypes, PlaneTypes and TileTypes. They are to keep track of the status of each tile so it's known what zone it is, what plane it's on or what type of tile it is - zone, road, rock, etc.
