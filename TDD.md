@@ -22,7 +22,7 @@ Everything that's created by and maintained by the engine
 | [BuildingWindow   ](TDD_Windows)           |    Game     |  Class   |    NAAA    |
 |                                       |             |          |            |
 | [UIManager        ](E_UI)             |   Engine    |  Class   |    NAAA    |
-| [UIRemote         ](TDD_Remote)             |    Game     |  Class   |    NAAA    |
+| [UIRemote         ](G_UI)             |    Game     |  Class   |    NAAA    |
 | [OptionBar        ](TDD_OptionBar)             |    Game     |  Class   |    NAAA    |
 | [OptionBarButton  ](TDD_OptionBar)             |    Game     |  Class   |    NAAA    |
 | [OptionBarWindow  ](TDD_OptionBar)             |    Game     |  Class   |    NAAA    |
