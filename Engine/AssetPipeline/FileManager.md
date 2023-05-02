@@ -30,8 +30,5 @@ Then access the values by de-referencing the file. Values under key-value pair c
 
 Example: `auto money = (*saveFile)["economy_manager"]["money"];`
 
-# GDD
-Using a file manager makes the game more scalable and can significantly increase performance. The use of JSON loader is useful for systems such: key bindings, building types and position, and the world data.
-
 # UML Diagram
 ![](https://i.imgur.com/i8oDA8s.png)
