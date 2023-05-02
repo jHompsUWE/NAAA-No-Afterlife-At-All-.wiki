@@ -7,7 +7,6 @@ Everything that's created by and maintained by the engine
 | [BuildingSpecies  ](WorldManager)     |    Game     |   Enum   |    NAAA    |
 | [PlaneType        ](WorldManager)     |    Game     |   Enum   |    NAAA    |
 | [TileType         ](WorldManager)     |    Game     |   Enum   |    NAAA    |
-| [SaveStruct       ](output)           |   Engine    |  Struct  |    NAAA    |
 | [GridData         ](WorldManager)     |    Game     |  Struct  |    NAAA    |
 | [BuildingData     ](Buildings)        |    Game     |  Struct  |    NAAA    |
 | [Animation        ](UI/Animation)     |   Engine    |  Class   |    NAAA    |
