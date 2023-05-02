@@ -1,6 +1,6 @@
 # File Manager
 
-* [GDD](FileManager#gdd)
+* [GDD](GDD-FileManager)
 
 # TDD
 
