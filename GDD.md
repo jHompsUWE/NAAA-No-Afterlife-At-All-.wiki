@@ -39,7 +39,7 @@
 | [GameState        ](GDD-GameState)        |   Engine    |  Class   |    NAAA    |
 | [GameStateBase    ](GDD-GameState)        |   Engine    |  Class   |    NAAA    |
 | [GameTutorial     ](GDD-GameState)        |   Engine    |  Class   |    NAAA    |
-| [GridLocation     ](GDD-Game)             |    Game     |  Class   |    NAAA    |
+| [GridLocation     ](GDD-WorldManager)             |    Game     |  Class   |    NAAA    |
 | [InputManager     ](GDD-Input)            |   Engine    |  Class   |    NAAA    |
 | [Listener         ](GDD-Event)            |   Engine    |  Class   |    NAAA    |
 | [Manager          ](GDD-Manager)          |   Engine    |  Class   |    NAAA    |
