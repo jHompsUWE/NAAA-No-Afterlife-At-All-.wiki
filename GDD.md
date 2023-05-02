@@ -1,8 +1,7 @@
 # GDD
 
-## Files
+## Files:
 
-# All Files:
 | File Name                             | Created For |   Type   | Created by |
 |:--------------------------------------|:-----------:|:--------:|:----------:|
 | [ZoneType         ](WorldManager)     |    Game     |   Enum   |    NAAA    |
