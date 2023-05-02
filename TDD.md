@@ -32,7 +32,7 @@ Everything that's created by and maintained by the engine
 | [EventManager     ](Event)            |   Engine    |  Class   |    NAAA    |
 | [FileManager    ](FileManager)      |   Engine    |  Class   |    NAAA    |
 | [WorldManager     ](WorldManager)     |    Game     |  Class   |    NAAA    |
-| [GameManager      ](GameState)        |   Engine    |  Class   |    NAAA    |
+| [GameManager      ](GameManager)        |   Engine    |  Class   |    NAAA    |
 | [GameMenu         ](GameState)        |   Engine    |  Class   |    NAAA    |
 | [GameOver         ](GameState)        |   Engine    |  Class   |    NAAA    |
 | [GamePaused       ](GameState)        |   Engine    |  Class   |    NAAA    |
