@@ -31,7 +31,7 @@
 | [Event            ](GDD-Event)            |   Engine    |  Class   |    NAAA    |
 | [FileManager      ](GDD-FileManager)      |   Engine    |  Class   |    NAAA    |
 | [WorldManager     ](GDD-WorldManager)     |    Game     |  Class   |    NAAA    |
-| [GameManager      ](GDD-GameState)        |   Engine    |  Class   |    NAAA    |
+| [GameManager      ](GDD-GameManager)        |   Engine    |  Class   |    NAAA    |
 | [GameMenu         ](GDD-GameState)        |   Engine    |  Class   |    NAAA    |
 | [GameOver         ](GDD-GameState)        |   Engine    |  Class   |    NAAA    |
 | [GamePaused       ](GDD-GameState)        |   Engine    |  Class   |    NAAA    |
