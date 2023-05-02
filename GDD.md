@@ -12,20 +12,20 @@
 | [BuildingData     ](GDD-Buildings)        |    Game     |  Struct  |    NAAA    |
 | [Animation        ](GDD-UI/Animation)     |   Engine    |  Class   |    NAAA    |
 |                                       |             |          |            |
-| [Button           ](GDD-Button)           |   Engine    |  Class   |    NAAA    |
-| [ButtonToggleWindow](GDD-G_UI)            |    Game     |  Class   |    NAAA    |
-| [ButtonOpenBW     ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
-| [ButtonSelectBW   ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
+| [Button           ](G_UI)           |   Engine    |  Class   |    NAAA    |
+| [ButtonToggleWindow](G_UI)            |    Game     |  Class   |    NAAA    |
+| [ButtonOpenBW     ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [ButtonSelectBW   ](G_UI)             |    Game     |  Class   |    NAAA    |
 |                                       |             |          |            |
-| [Window           ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
-| [WindowDraggable  ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
-| [BuildingWindow   ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
+| [Window           ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [WindowDraggable  ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [BuildingWindow   ](G_UI)             |    Game     |  Class   |    NAAA    |
 |                                       |             |          |            |
-| [UIManager        ](GDD-E_UI)             |   Engine    |  Class   |    NAAA    |
-| [UIRemote         ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
-| [OptionBar        ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
-| [OptionBarButton  ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
-| [OptionBarWindow  ](GDD-G_UI)             |    Game     |  Class   |    NAAA    |
+| [UIManager        ](G_UI)             |   Engine    |  Class   |    NAAA    |
+| [UIRemote         ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [OptionBar        ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [OptionBarButton  ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [OptionBarWindow  ](G_UI)             |    Game     |  Class   |    NAAA    |
 |                                       |             |          |            |
 | [EconomyManager   ](GDD-Economy)          |    Game     |  Class   |    NAAA    |
 | [Event            ](GDD-Event)            |   Engine    |  Class   |    NAAA    |
