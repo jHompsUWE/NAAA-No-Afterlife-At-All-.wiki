@@ -1,7 +1,7 @@
 # File Manager
 
-* [TDD](SoulManager#tdd)
-* [GDD](SoulManager#gdd)
+* [TDD](FileManager#tdd)
+* [GDD](FileManager#gdd)
 
 # TDD
 
