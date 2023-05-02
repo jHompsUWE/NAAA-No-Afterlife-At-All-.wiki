@@ -17,3 +17,6 @@ Button Open Building Window. Has similar functionality to Button Toggle Window, 
 
 ButtonSelectBW - 
 Button Select Building Window. Does not have function for detecting clicks, as this is handled by the BuildingWindow it is a member of. Has TextObjects to be replaced by the name of a ButtonOpenBW, and functionality to change colour to denote currently being selectable.
+
+OptionBarButton - 
+Covered by TDD OptionBar
