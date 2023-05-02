@@ -7,9 +7,8 @@
 | [BuildingSpecies  ](GDD-WorldManager)     |    Game     |   Enum   |    NAAA    |
 | [PlaneType        ](GDD-WorldManager)     |    Game     |   Enum   |    NAAA    |
 | [TileType         ](GDD-WorldManager)     |    Game     |   Enum   |    NAAA    |
-| [SaveStruct       ](GDD-output)           |   Engine    |  Struct  |    NAAA    |
 | [GridData         ](GDD-WorldManager)     |    Game     |  Struct  |    NAAA    |
-| [BuildingData     ](GDD-Buildings)        |    Game     |  Struct  |    NAAA    |
+| [BuildingData     ](GDD-WorldManager)        |    Game     |  Struct  |    NAAA    |
 | [Animation        ](GDD-UI/Animation)     |   Engine    |  Class   |    NAAA    |
 |                                       |             |          |            |
 | [Button           ](G_UI)           |   Engine    |  Class   |    NAAA    |
