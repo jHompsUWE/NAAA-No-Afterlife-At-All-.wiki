@@ -11,16 +11,27 @@ Everything that's created by and maintained by the engine
 | [GridData         ](WorldManager)     |    Game     |  Struct  |    NAAA    |
 | [BuildingData     ](Buildings)        |    Game     |  Struct  |    NAAA    |
 | [Animation        ](UI/Animation)     |   Engine    |  Class   |    NAAA    |
-| [BuildingButton   ](G_UI)             |    Game     |  Class   |    NAAA    |
-| [BuildingWindow   ](G_UI)             |    Game     |  Class   |    NAAA    |
+|                                       |             |          |            |
 | [Button           ](Button)           |   Engine    |  Class   |    NAAA    |
+| [ButtonToggleWindow](G_UI)            |    Game     |  Class   |    NAAA    |
+| [ButtonOpenBW     ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [ButtonSelectBW   ](G_UI)             |    Game     |  Class   |    NAAA    |
+|                                       |             |          |            |
+| [Window           ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [WindowDraggable  ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [BuildingWindow   ](G_UI)             |    Game     |  Class   |    NAAA    |
+|                                       |             |          |            |
+| [UIManager        ](E_UI)             |   Engine    |  Class   |    NAAA    |
+| [UIRemote         ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [OptionBar        ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [OptionBarButton  ](G_UI)             |    Game     |  Class   |    NAAA    |
+| [OptionBarWindow  ](G_UI)             |    Game     |  Class   |    NAAA    |
+|                                       |             |          |            |
 | [EconomyManager   ](Economy)          |    Game     |  Class   |    NAAA    |
 | [Event            ](Event)            |   Engine    |  Class   |    NAAA    |
 | [EventManager     ](Event)            |   Engine    |  Class   |    NAAA    |
 | [FileManagerV2    ](FileManager)      |   Engine    |  Class   |    NAAA    |
 | [WorldManager     ](WorldManager)     |    Game     |  Class   |    NAAA    |
-| [UIManager        ](E_UI)             |   Engine    |  Class   |    NAAA    |
-| [UIRemote         ](G_UI)             |    Game     |  Class   |    NAAA    |
 | [GameManager      ](GameState)        |   Engine    |  Class   |    NAAA    |
 | [GameMenu         ](GameState)        |   Engine    |  Class   |    NAAA    |
 | [GameOver         ](GameState)        |   Engine    |  Class   |    NAAA    |
