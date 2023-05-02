@@ -3,6 +3,6 @@
 *   [game](home.md)
 *   [engine](home.md)
 
-## [Game](Game/Game.md)
+## [GDD](GDD.md)
 
-## [Engine](Engine/Engine.md)
+## [TDD](TDD.md)
